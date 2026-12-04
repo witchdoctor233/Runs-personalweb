@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1120" width="900" height="1120" role="img" aria-label="人物头像占位图">
+  <defs>
+    <linearGradient id="pbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#101419"/>
+      <stop offset="1" stop-color="#07090B"/>
+    </linearGradient>
+    <linearGradient id="fig" x1="0" y1="0" x2="0.6" y2="1">
+      <stop offset="0" stop-color="#1B222A"/>
+      <stop offset="1" stop-color="#0C1014"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#C8F24D" stop-opacity="0.85"/>
+      <stop offset="0.5" stop-color="#C8F24D" stop-opacity="0.05"/>
+      <stop offset="1" stop-color="#5C6BFF" stop-opacity="0.5"/>
+    </linearGradient>
+    <filter id="pgrain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+  </defs>
+  <rect width="900" height="1120" fill="url(#pbg)"/>
+  <g stroke="#E9EDF2" stroke-width="1" opacity="0.07">
+    <path d="M0 280 H900 M0 560 H900 M0 840 H900 M300 0 V1120 M600 0 V1120"/>
+  </g>
+  <circle cx="450" cy="430" r="250" fill="#C8F24D" opacity="0.06"/>
+  <g>
+    <path d="M450 250 c 96 0 156 66 156 156 c 0 96 -70 168 -156 168 c -86 0 -156 -72 -156 -168 c 0 -90 60 -156 156 -156 z" fill="url(#fig)"/>
+    <path d="M450 168 c 108 0 178 78 178 186 c 0 96 -80 178 -178 178 c -98 0 -178 -82 -178 -178 c 0 -108 70 -186 178 -186 z" fill="none" stroke="url(#rim)" stroke-width="2.5"/>
+    <path d="M262 620 c 34 -130 118 -186 188 -186 c 70 0 154 56 188 186 c 22 84 26 214 22 320 H240 c -8 -106 -2 -236 22 -320 z" fill="url(#fig)"/>
+    <path d="M262 620 c 34 -130 118 -186 188 -186 c 70 0 154 56 188 186" fill="none" stroke="url(#rim)" stroke-width="2"/>
+  </g>
+  <g fill="#E9EDF2" opacity="0.6">
+    <rect x="52" y="60" width="120" height="4"/>
+    <rect x="52" y="82" width="64" height="4" opacity="0.5"/>
+  </g>
+  <text x="52" y="1060" font-family="Inter, Arial, sans-serif" font-size="26" letter-spacing="8" fill="#E9EDF2" opacity="0.35">PORTRAIT</text>
+  <rect width="900" height="1120" filter="url(#pgrain)" opacity="0.09"/>
+</svg>

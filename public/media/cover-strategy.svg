@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-label="营销策划封面占位图">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0A0D11"/>
+      <stop offset="1" stop-color="#06080A"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#C8F24D" stop-opacity="0.25"/>
+      <stop offset="1" stop-color="#C8F24D" stop-opacity="0.95"/>
+    </linearGradient>
+    <filter id="grain3">
+      <feTurbulence type="fractalNoise" baseFrequency="0.95" numOctaves="3"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#bg3)"/>
+  <g stroke="#E9EDF2" stroke-width="1" opacity="0.10">
+    <path d="M160 200 H1440 M160 380 H1440 M160 560 H1440 M160 740 H1440"/>
+    <path d="M160 200 V900 M480 200 V900 M800 200 V900 M1120 200 V900 M1440 200 V900"/>
+  </g>
+  <g fill="url(#bar)">
+    <rect x="240" y="620" width="88" height="280"/>
+    <rect x="400" y="500" width="88" height="400"/>
+    <rect x="560" y="700" width="88" height="200"/>
+    <rect x="720" y="400" width="88" height="500"/>
+    <rect x="880" y="560" width="88" height="340"/>
+    <rect x="1040" y="300" width="88" height="600"/>
+    <rect x="1200" y="460" width="88" height="440"/>
+  </g>
+  <g stroke="#C8F24D" stroke-width="2" opacity="0.7">
+    <path d="M160 300 H1440" stroke-dasharray="10 14"/>
+  </g>
+  <circle cx="1124" cy="300" r="10" fill="#C8F24D"/>
+  <g stroke="#E9EDF2" stroke-width="1" opacity="0.35">
+    <circle cx="1124" cy="300" r="80" fill="none"/>
+    <path d="M1004 300 H1244 M1124 180 V420"/>
+  </g>
+  <g fill="#E9EDF2" opacity="0.75">
+    <rect x="160" y="880" width="180" height="6"/>
+    <rect x="360" y="880" width="90" height="6" opacity="0.5"/>
+  </g>
+  <rect width="1600" height="1000" filter="url(#grain3)" opacity="0.09"/>
+</svg>

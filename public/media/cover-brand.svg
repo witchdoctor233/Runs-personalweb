@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-label="品牌营销封面占位图">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0C1013"/>
+      <stop offset="1" stop-color="#06080A"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.72" cy="0.28" r="0.55">
+      <stop offset="0" stop-color="#C8F24D" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#C8F24D" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cool" cx="0.2" cy="0.85" r="0.6">
+      <stop offset="0" stop-color="#5C6BFF" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#5C6BFF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#bg)"/>
+  <rect width="1600" height="1000" fill="url(#glow)"/>
+  <rect width="1600" height="1000" fill="url(#cool)"/>
+  <g opacity="0.22" stroke="#E9EDF2" stroke-width="1">
+    <path d="M0 250 H1600 M0 500 H1600 M0 750 H1600"/>
+    <path d="M400 0 V1000 M800 0 V1000 M1200 0 V1000"/>
+  </g>
+  <g opacity="0.9">
+    <path d="M-100 1100 L 520 -100 L 700 -100 L 80 1100 Z" fill="#C8F24D" opacity="0.10"/>
+    <path d="M240 1100 L 860 -100 L 940 -100 L 320 1100 Z" fill="#C8F24D" opacity="0.16"/>
+  </g>
+  <circle cx="1180" cy="640" r="240" fill="none" stroke="#C8F24D" stroke-width="2" opacity="0.5"/>
+  <circle cx="1180" cy="640" r="150" fill="none" stroke="#E9EDF2" stroke-width="1" opacity="0.25"/>
+  <circle cx="1180" cy="640" r="66" fill="#C8F24D" opacity="0.9"/>
+  <g fill="#E9EDF2" opacity="0.8">
+    <rect x="120" y="120" width="132" height="4"/>
+    <rect x="120" y="140" width="64" height="4" opacity="0.5"/>
+  </g>
+  <rect width="1600" height="1000" filter="url(#grain)" opacity="0.10"/>
+</svg>

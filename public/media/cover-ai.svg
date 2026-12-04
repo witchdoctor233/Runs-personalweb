@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-label="AI 工作流封面占位图">
+  <defs>
+    <linearGradient id="bg5" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#080B0F"/>
+      <stop offset="1" stop-color="#0D1116"/>
+    </linearGradient>
+    <linearGradient id="node" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1D2833"/>
+      <stop offset="1" stop-color="#0C1116"/>
+    </linearGradient>
+    <filter id="grain5">
+      <feTurbulence type="fractalNoise" baseFrequency="0.92" numOctaves="3"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#bg5)"/>
+  <g stroke="#C8F24D" stroke-width="1" opacity="0.22">
+    <path d="M150 250 C 500 120, 700 460, 1050 330 S 1400 620, 1470 470" fill="none"/>
+    <path d="M150 250 C 520 520, 700 300, 1050 330 S 1400 700, 1470 470" fill="none"/>
+    <path d="M150 500 C 480 640, 760 250, 1050 330 S 1380 480, 1470 470" fill="none"/>
+  </g>
+  <g stroke="#E9EDF2" stroke-width="1" opacity="0.14">
+    <path d="M880 160 V 840 M1120 160 V 840 M1360 160 V 840" fill="none"/>
+  </g>
+  <g>
+    <rect x="90" y="200" width="120" height="120" rx="14" fill="url(#node)" stroke="#E9EDF2" stroke-opacity="0.18"/>
+    <rect x="330" y="200" width="120" height="120" rx="14" fill="url(#node)" stroke="#E9EDF2" stroke-opacity="0.18"/>
+    <rect x="1080" y="270" width="120" height="120" rx="14" fill="url(#node)" stroke="#C8F24D" stroke-opacity="0.55"/>
+    <rect x="1320" y="400" width="120" height="120" rx="14" fill="url(#node)" stroke="#E9EDF2" stroke-opacity="0.18"/>
+    <rect x="900" y="560" width="120" height="120" rx="14" fill="url(#node)" stroke="#E9EDF2" stroke-opacity="0.18"/>
+    <rect x="600" y="680" width="120" height="120" rx="14" fill="url(#node)" stroke="#E9EDF2" stroke-opacity="0.18"/>
+  </g>
+  <g fill="#C8F24D">
+    <circle cx="210" cy="260" r="7"/><circle cx="450" cy="260" r="7"/>
+    <circle cx="1140" cy="330" r="9"/><circle cx="1380" cy="460" r="7"/>
+    <circle cx="960" cy="620" r="7"/><circle cx="660" cy="740" r="7"/>
+  </g>
+  <g fill="#E9EDF2" opacity="0.55">
+    <rect x="90" y="760" width="420" height="4"/>
+    <rect x="90" y="784" width="240" height="4" opacity="0.5"/>
+  </g>
+  <rect width="1600" height="1000" filter="url(#grain5)" opacity="0.09"/>
+</svg>

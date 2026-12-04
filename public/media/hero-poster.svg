@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080" role="img" aria-label="首屏背景占位图">
+  <defs>
+    <linearGradient id="hbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0A0D11"/>
+      <stop offset="0.55" stop-color="#080A0D"/>
+      <stop offset="1" stop-color="#050607"/>
+    </linearGradient>
+    <radialGradient id="hglowA" cx="0.22" cy="0.3" r="0.5">
+      <stop offset="0" stop-color="#C8F24D" stop-opacity="0.30"/>
+      <stop offset="1" stop-color="#C8F24D" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="hglowB" cx="0.82" cy="0.72" r="0.55">
+      <stop offset="0" stop-color="#5C6BFF" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#5C6BFF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="hgrain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+    <filter id="hblur"><feGaussianBlur stdDeviation="70"/></filter>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#hbg)"/>
+  <g filter="url(#hblur)" opacity="0.85">
+    <ellipse cx="520" cy="380" rx="360" ry="240" fill="#C8F24D" opacity="0.10"/>
+    <ellipse cx="1400" cy="760" rx="420" ry="260" fill="#5C6BFF" opacity="0.12"/>
+  </g>
+  <rect width="1920" height="1080" fill="url(#hglowA)"/>
+  <rect width="1920" height="1080" fill="url(#hglowB)"/>
+  <g stroke="#E9EDF2" stroke-width="1" opacity="0.07">
+    <path d="M0 216 H1920 M0 432 H1920 M0 648 H1920 M0 864 H1920"/>
+    <path d="M240 0 V1080 M480 0 V1080 M720 0 V1080 M960 0 V1080 M1200 0 V1080 M1440 0 V1080 M1680 0 V1080"/>
+  </g>
+  <g stroke="#C8F24D" stroke-width="2" opacity="0.35" fill="none">
+    <path d="M-120 900 L 760 -60 L 900 -60 L 20 900 Z" opacity="0.5"/>
+    <path d="M560 1080 L 1480 -60 L 1580 -60 L 660 1080 Z" opacity="0.28"/>
+  </g>
+  <circle cx="1520" cy="300" r="180" fill="none" stroke="#E9EDF2" opacity="0.12"/>
+  <rect width="1920" height="1080" filter="url(#hgrain)" opacity="0.08"/>
+</svg>
